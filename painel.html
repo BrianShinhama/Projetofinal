@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel da Loja - TechNova</title>
+    <link rel="stylesheet" href="painel.css">
+</head>
+<body>
+
+    <!-- Menu Superior -->
+    <nav class="navbar">
+        <div class="logo">TechNova</div>
+        <ul class="nav-links">
+            <li><a href="painel.html" class="active">Produtos</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+            <li><a href="pedidos.html">Pedidos</a></li>
+        </ul>
+        <!-- Redirecionamento primitivo de volta para o login -->
+        <a href="index.html" class="btn-sair">Sair</a>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <main class="container">
+        <header class="page-header">
+            <h2>Catálogo de Produtos</h2>
+            <!-- Link que levaria para a tela de cadastro -->
+            <a href="cadastro-produto.html" class="btn-primary">+ Novo Produto</a>
+        </header>
+
+        <!-- Grid de Produtos -->
+        <div class="product-grid">
+            
+            <!-- Cartão de Produto 1 -->
+            <div class="product-card">
+                <div class="product-img">🎧</div>
+                <h3>Headset Gamer RGB</h3>
+                <p class="price">R$ 259,90</p>
+                <p class="stock">Estoque: 12 unidades</p>
+                <div class="card-actions">
+                    <button class="btn-edit">Editar</button>
+                    <button class="btn-delete">Excluir</button>
+                </div>
+            </div>
+
+            <!-- Cartão de Produto 2 -->
+            <div class="product-card">
+                <div class="product-img">⌨️</div>
+                <h3>Teclado Mecânico</h3>
+                <p class="price">R$ 349,50</p>
+                <p class="stock">Estoque: 8 unidades</p>
+                <div class="card-actions">
+                    <button class="btn-edit">Editar</button>
+                    <button class="btn-delete">Excluir</button>
+                </div>
+            </div>
+
+            <!-- Cartão de Produto 3 -->
+            <div class="product-card">
+                <div class="product-img">🖱️</div>
+                <h3>Mouse Wireless 7200DPI</h3>
+                <p class="price">R$ 129,90</p>
+                <p class="stock">Estoque: 25 unidades</p>
+                <div class="card-actions">
+                    <button class="btn-edit">Editar</button>
+                    <button class="btn-delete">Excluir</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
