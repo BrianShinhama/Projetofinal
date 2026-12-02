@@ -1,0 +1,25 @@
+{
+  "name": "projetofinal",
+  "version": "1.0.0",
+  "description": "Aplicação web para gerenciar produtos, clientes e pedidos de uma loja GEEK, especializada na venda de mangás, action figures, camisetas e outros itens relacionados ao universo de animes e cultura geek.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrianShinhama/Projetofinal.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BrianShinhama/Projetofinal/issues"
+  },
+  "homepage": "https://github.com/BrianShinhama/Projetofinal#readme",
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.0"
+  }
+}
